@@ -286,9 +286,8 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
-hl.bind(mainMod .. " + L",  hl.dsp.exec_cmd("hyprlock"))
---hl.bind("Super_L", hl.dsp.exec_cmd("hyprlock"), { locked = true })
+hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle onlyhl.bind("SHIFT"+mainMod .. " + L",  hl.dsp.exec_cmd("hyprlock"))
+hl.bind("SHIFT + "..mainMod .. " + L",  hl.dsp.exec_cmd("hyprlock"))
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind("F1+ H",  hl.dsp.focus({ direction = "left" }))
